@@ -15,7 +15,7 @@ RUN --mount=type=secret,id=proxy_ca \
     && test -f /worker/node_modules/@idea-map/server/dist/backup-bucket.js \
     && test -d /worker/node_modules/@google-cloud/storage
 
-FROM postgis/postgis@sha256:4a43e3c3e5d55b9208240fc71db543b79c638766280c625a425bd0a2390989c4
+FROM postgis/postgis@sha256:5444531ee802df86c55f9c9b36f95b1c56b99768278c48105e9e927fe8359a7a
 ENV NODE_ENV=production
 WORKDIR /app
 RUN test -r /etc/ssl/certs/ca-certificates.crt && pg_dump --version && psql --version
